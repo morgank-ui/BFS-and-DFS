@@ -1,0 +1,12 @@
+ALGORITHM DFS(Graph, Vertex)
+
+1. Start
+2. Mark Vertex as visited.
+3. Display Vertex.
+
+4. FOR each adjacent vertex U of Vertex DO
+      IF U is not visited THEN
+          DFS(Graph, U).
+   END FOR
+
+5. Stop.

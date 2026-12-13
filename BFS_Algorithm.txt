@@ -1,0 +1,20 @@
+ALGORITHM BFS(Graph, Start)
+
+1. Start
+2. Create an empty queue Q.
+3. Mark all vertices as unvisited.
+4. Mark Start as visited.
+5. Insert Start into queue Q.
+
+6. WHILE Q is not empty DO
+      a. Remove the front vertex V from Q.
+      b. Display V.
+
+      c. FOR each adjacent vertex U of V DO
+            IF U is not visited THEN
+                i. Mark U as visited.
+                ii. Insert U into queue Q.
+         END FOR
+   END WHILE
+
+7. Stop.
